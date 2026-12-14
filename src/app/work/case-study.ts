@@ -29,6 +29,15 @@ import { Reveal, Spotlight } from '../shared/fx';
           <a [routerLink]="c.lang.home()" fragment="contact" class="btn-ghost">{{ t().cs.walkthrough }}</a>
         </div>
 
+        @if (p.video; as v) {
+          <div reveal="240" class="mt-14">
+            <p class="eyebrow mb-4">▶ {{ t().cs.demo }}</p>
+            <video [src]="v.src" [poster]="v.poster" controls playsinline preload="none" muted
+              class="w-full rounded-3xl border border-white/10 bg-panel" [style.box-shadow]="'0 40px 120px -40px ' + p.accent + '66'"></video>
+            <p class="mt-2 text-xs text-slate-400">{{ t().cs.demoNote }}</p>
+          </div>
+        }
+
         <!-- Gallery -->
         <div reveal="240" class="mt-14">
           <div class="overflow-hidden rounded-3xl border border-white/10 bg-panel shadow-2xl"

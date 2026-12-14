@@ -19,6 +19,8 @@ export interface Project {
   /** Tailwind-free accent used for gradients/glows. */
   accent: string;
   images: string[];
+  /** Captioned demo recording (webm) and its poster frame. */
+  video?: { src: string; poster: string };
   /** Screenshots use fictional demo data (shows a note under the gallery). */
   demoData?: boolean;
   summary: string;
@@ -49,6 +51,7 @@ export const PROJECTS: Project[] = [
     year: '2026',
     accent: '#38bdf8',
     demoData: true,
+    video: { src: '/video/anima-demo.webm', poster: '/video/anima-demo-poster.jpg' },
     images: seq('anima', ['dashboard-approvals', 'employee-directory', 'employee-file', 'org-structure', 'payroll-run', 'performance-evaluation']),
     summary:
       'A multi-tenant ERP designed for public institutions as a modern replacement for SAP. Its first pillar is Human Capital: employee records, org structure, personnel actions, payroll and evaluations — with security and auditability built in from day one.',
@@ -96,6 +99,7 @@ export const PROJECTS: Project[] = [
     year: '2026',
     accent: '#a3e635',
     demoData: true,
+    video: { src: '/video/selem-demo.webm', poster: '/video/selem-demo-poster.jpg' },
     images: seq('selem', ['room-board', 'checkin', 'housekeeping-mobile', 'fiscal-invoice', 'payroll', 'financial-report']),
     summary:
       'An operations system for a hotel in the Dominican Republic that also runs the owner’s rental building. It replaced paper and spreadsheets for the front desk, housekeeping, billing, payroll and the owner’s reporting.',
@@ -236,6 +240,7 @@ export const PROJECTS: Project[] = [
     year: '2026',
     accent: '#4ade80',
     demoData: true,
+    video: { src: '/video/claridad-demo.webm', poster: '/video/claridad-demo-poster.jpg' },
     images: seq('claridad', ['inbox', 'case-file', 'approval', 'dashboard', 'intake-form']),
     summary:
       'A multi-institution platform for access-to-information offices: intake, assignment, collaboration between units, approval and the official response to every citizen request — inside the legal deadline.',

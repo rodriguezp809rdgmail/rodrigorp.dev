@@ -13,8 +13,20 @@ export const PROFILE = {
   github: 'https://github.com/rodriguezp809rdgmail',
   source: 'https://github.com/rodriguezp809rdgmail/rodrigorp.dev',
   cv: '/Rodrigo-Rodriguez-CV.pdf',
+  whatsapp: 'https://wa.me/18093764728',
+  /** Scheduling link (e.g. https://cal.com/<user>/20min). Empty = the button is hidden. */
+  calendar: '',
   formspree: 'https://formspree.io/f/mblkdrkj',
   site: 'https://www.rodrigorp.dev',
+  /** One-glance summary for recruiters. Source: resume v6. */
+  glance: [
+    { k: 'Role', v: 'Software Engineer · Senior Frontend (Angular) · Full-stack (.NET)' },
+    { k: 'Experience', v: '5+ years professional, plus 4 years of consulting' },
+    { k: 'Time zone', v: 'UTC−4 (Dominican Republic): full overlap with US Eastern, works with US Pacific and EU afternoons' },
+    { k: 'Languages', v: 'Spanish (native) · English (bilingual)' },
+    { k: 'Work setup', v: 'Remote · On-site in Dominican Republic · Relocation with visa sponsorship' },
+    { k: 'Core stack', v: 'Angular · React / Next.js · TypeScript · .NET · Node.js · PostgreSQL' },
+  ],
   stats: [
     { value: '5+', label: 'years shipping production software' },
     { value: '200k', label: 'customer base on SaaS I built UI for' },

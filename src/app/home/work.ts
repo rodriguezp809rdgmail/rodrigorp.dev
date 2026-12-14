@@ -47,6 +47,7 @@ export class Cover { readonly p = input.required<Project>(); }
       }
       <div class="absolute inset-0 bg-gradient-to-t from-panel via-transparent to-transparent opacity-80"></div>
       <span class="chip absolute left-4 top-4 !bg-black/50 backdrop-blur">{{ c.ui().category[p().category] }} · {{ p().year }}</span>
+      @if (p().video) { <span class="chip absolute bottom-4 left-4 !border-white/20 !bg-black/70 backdrop-blur">▶ {{ c.ui().work.video }}</span> }
       @if (p().caseStudy) { <span class="chip absolute right-4 top-4 !border-sky-400/50 !bg-slate-950/80 !text-sky-200 backdrop-blur">{{ c.ui().work.caseStudy }}</span> }
     </div>
     <div class="flex flex-1 flex-col gap-3 p-6">

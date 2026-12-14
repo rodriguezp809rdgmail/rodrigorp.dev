@@ -1,6 +1,7 @@
 import { ChangeDetectionStrategy, Component, effect, inject } from '@angular/core';
 import { Meta, Title } from '@angular/platform-browser';
 import { Content } from '../i18n/content';
+import { Glance } from './glance';
 import { Hero } from './hero';
 import { Work } from './work';
 import { About, Contact, Experience, Marquee, Testimonials } from './sections';
@@ -8,9 +9,10 @@ import { About, Contact, Experience, Marquee, Testimonials } from './sections';
 @Component({
   selector: 'app-home',
   changeDetection: ChangeDetectionStrategy.OnPush,
-  imports: [Hero, Marquee, Work, Experience, About, Testimonials, Contact],
+  imports: [Hero, Glance, Marquee, Work, Experience, About, Testimonials, Contact],
   template: `
     <app-hero />
+    <app-glance />
     <app-marquee />
     <app-work />
     <app-experience />

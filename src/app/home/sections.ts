@@ -180,6 +180,8 @@ export class Testimonials {
             <span>{{ p().email }}<span class="block text-xs text-slate-400">{{ copied() ? t().contact.copied : t().contact.copy }}</span></span>
           </button>
           <div class="flex flex-wrap gap-3 pt-2">
+            @if (p().calendar) { <a [href]="p().calendar" target="_blank" rel="noopener" class="btn-primary !py-2">{{ t().glance.call }}</a> }
+            <a [href]="p().whatsapp + '?text=' + waText()" target="_blank" rel="noopener" class="btn-ghost !py-2">WhatsApp ↗</a>
             <a [href]="p().linkedin" target="_blank" rel="noopener" class="btn-ghost !py-2">LinkedIn ↗</a>
             <a [href]="p().github" target="_blank" rel="noopener" class="btn-ghost !py-2">GitHub ↗</a>
             <a [href]="p().cv" target="_blank" rel="noopener" class="btn-ghost !py-2">{{ t().contact.cv }}</a>
@@ -225,6 +227,7 @@ export class Contact {
   private readonly c = inject(Content);
   readonly p = this.c.profile;
   readonly t = this.c.ui;
+  readonly waText = () => encodeURIComponent(this.t().glance.waText);
   readonly copied = signal(false);
   readonly state = signal<'idle' | 'sending' | 'sent'>('idle');
   readonly error = signal('');

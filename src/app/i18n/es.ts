@@ -10,6 +10,14 @@ export const PROFILE_ES: typeof PROFILE = {
   pitch: 'Construyo plataformas de gobierno, ERPs y productos SaaS que la gente usa cada día, desde la arquitectura hasta el último píxel.',
   location: 'República Dominicana',
   availability: ['Remoto', 'Presencial en República Dominicana', 'Abierto a reubicación (patrocinio de visa)'],
+  glance: [
+    { k: 'Rol', v: 'Software Engineer · Senior Frontend (Angular) · Full-stack (.NET)' },
+    { k: 'Experiencia', v: 'Más de 5 años profesionales, más 4 años de consultoría' },
+    { k: 'Zona horaria', v: 'UTC−4 (República Dominicana): coincide con todo el horario del este de EE. UU. y con las tardes de Europa' },
+    { k: 'Idiomas', v: 'Español (nativo) · Inglés (bilingüe)' },
+    { k: 'Modalidad', v: 'Remoto · Presencial en República Dominicana · Reubicación con patrocinio de visa' },
+    { k: 'Stack principal', v: 'Angular · React / Next.js · TypeScript · .NET · Node.js · PostgreSQL' },
+  ],
   stats: [
     { value: '5+', label: 'años entregando software en producción' },
     { value: '200k', label: 'clientes en la base del SaaS cuya UI construí' },
