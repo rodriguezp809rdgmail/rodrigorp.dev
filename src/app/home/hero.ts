@@ -2,12 +2,12 @@ import { ChangeDetectionStrategy, Component, DestroyRef, afterNextRender, inject
 import { RouterLink } from '@angular/router';
 import { Content } from '../i18n/content';
 import { Aurora } from '../shared/aurora';
-import { Reveal, prefersReducedMotion } from '../shared/fx';
+import { prefersReducedMotion } from '../shared/fx';
 
 @Component({
   selector: 'app-hero',
   changeDetection: ChangeDetectionStrategy.OnPush,
-  imports: [Aurora, Reveal, RouterLink],
+  imports: [Aurora, RouterLink],
   template: `
   <section class="relative isolate flex min-h-[100svh] items-center overflow-hidden pt-28 pb-16">
     <app-aurora />
@@ -16,24 +16,24 @@ import { Reveal, prefersReducedMotion } from '../shared/fx';
 
     <div class="container-x grid items-center gap-12 lg:grid-cols-[1.25fr_0.75fr]">
       <div>
-        <p reveal class="chip mb-6 !border-emerald-400/30 !bg-emerald-400/10 !text-emerald-300">
+        <p class="rise chip mb-6 !border-emerald-400/30 !bg-emerald-400/10 !text-emerald-300">
           <span class="pulse-dot inline-block h-2 w-2 rounded-full bg-emerald-400"></span>
           {{ t().hero.open }}
         </p>
-        <h1 reveal="80" class="text-5xl font-bold leading-[1.02] sm:text-7xl">
+        <h1 style="--d:80ms" class="rise text-5xl font-bold leading-[1.02] sm:text-7xl">
           {{ p().name }}<span class="text-gradient">.</span>
         </h1>
-        <p reveal="160" class="mt-4 font-display text-2xl text-white/90 sm:text-3xl" aria-live="polite">
+        <p style="--d:160ms" class="rise mt-4 font-display text-2xl text-white/90 sm:text-3xl" aria-live="polite">
           <span class="sr-only">{{ p().role }}</span>
           <span aria-hidden="true">{{ typed() }}<span class="caret ml-0.5 text-sky-300">▍</span></span>
         </p>
-        <p reveal="240" class="mt-6 max-w-xl text-lg leading-relaxed text-slate-300">{{ p().pitch }}</p>
-        <div reveal="320" class="mt-8 flex flex-wrap gap-3">
+        <p style="--d:240ms" class="rise mt-6 max-w-xl text-lg leading-relaxed text-slate-300">{{ p().pitch }}</p>
+        <div style="--d:320ms" class="rise mt-8 flex flex-wrap gap-3">
           <a [routerLink]="c.lang.home()" fragment="work" class="btn-primary">{{ t().hero.viewWork }}</a>
           <a [href]="p().cv" target="_blank" rel="noopener" class="btn-ghost">{{ t().nav.cv }}</a>
           <a [routerLink]="c.lang.home()" fragment="contact" class="btn-ghost">{{ t().hero.contact }}</a>
         </div>
-        <dl reveal="400" class="mt-12 grid max-w-2xl grid-cols-2 gap-6 sm:grid-cols-4">
+        <dl style="--d:400ms" class="rise mt-12 grid max-w-2xl grid-cols-2 gap-6 sm:grid-cols-4">
           @for (s of p().stats; track s.label) {
             <div>
               <dt class="sr-only">{{ s.label }}</dt>
@@ -44,7 +44,7 @@ import { Reveal, prefersReducedMotion } from '../shared/fx';
         </dl>
       </div>
 
-      <div reveal="200" class="relative mx-auto hidden w-full max-w-sm lg:block">
+      <div style="--d:200ms" class="rise relative mx-auto hidden w-full max-w-sm lg:block">
         <div class="absolute inset-x-6 bottom-0 top-16 rounded-[2.5rem] bg-gradient-to-br from-brand/40 via-brand-2/30 to-brand-3/30 blur-2xl"></div>
         <div class="glass relative overflow-hidden rounded-[2.5rem] pt-6">
           <img src="/img/people/rodrigo-cutout.png" [alt]="t().hero.portrait" width="390" height="600"
@@ -62,7 +62,7 @@ import { Reveal, prefersReducedMotion } from '../shared/fx';
       </div>
     </div>
 
-    <a [routerLink]="c.lang.home()" fragment="work" class="absolute bottom-6 left-1/2 hidden -translate-x-1/2 text-xs tracking-[0.3em] text-slate-500 hover:text-white sm:block">{{ t().hero.scroll }}</a>
+    <a [routerLink]="c.lang.home()" fragment="work" class="absolute bottom-6 left-1/2 hidden -translate-x-1/2 text-xs tracking-[0.3em] text-slate-400 hover:text-white sm:block">{{ t().hero.scroll }}</a>
   </section>`,
 })
 export class Hero {

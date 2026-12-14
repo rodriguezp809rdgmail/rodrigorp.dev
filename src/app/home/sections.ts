@@ -8,7 +8,7 @@ import { Reveal, Spotlight } from '../shared/fx';
   template: `
   <div class="relative overflow-hidden border-y border-white/5 bg-white/[0.02] py-6 [mask-image:linear-gradient(90deg,transparent,black_15%,black_85%,transparent)]">
     <p class="sr-only">{{ c.ui().marquee }}: {{ orgs().join(', ') }}</p>
-    <div class="animate-marquee flex w-max gap-12 whitespace-nowrap font-display text-lg text-slate-500" aria-hidden="true">
+    <div class="animate-marquee flex w-max gap-12 whitespace-nowrap font-display text-lg text-slate-400" aria-hidden="true">
       @for (x of loop(); track $index) {
         <span>{{ x }}</span><span class="text-brand/50">✦</span>
       }
@@ -44,7 +44,7 @@ export class Marquee {
                 <h3 class="text-xl font-semibold">{{ j.title }} <span class="text-slate-400">· {{ j.company }}</span></h3>
                 <p class="text-sm text-slate-400">{{ j.dates }}</p>
               </header>
-              <p class="mt-1 text-xs text-slate-500">{{ j.location }}</p>
+              <p class="mt-1 text-xs text-slate-400">{{ j.location }}</p>
               @if (j.summary) { <p class="mt-4 text-slate-300">{{ j.summary }}</p> }
               @if (j.bullets.length) {
                 <ul class="mt-4 space-y-2 text-sm leading-relaxed text-slate-300">
@@ -177,7 +177,7 @@ export class Testimonials {
         <div reveal="320" class="mt-10 space-y-3">
           <button type="button" (click)="copy()" class="group flex items-center gap-3 text-left text-lg text-white">
             <span class="glass flex h-11 w-11 items-center justify-center rounded-full">@</span>
-            <span>{{ p().email }}<span class="block text-xs text-slate-500">{{ copied() ? t().contact.copied : t().contact.copy }}</span></span>
+            <span>{{ p().email }}<span class="block text-xs text-slate-400">{{ copied() ? t().contact.copied : t().contact.copy }}</span></span>
           </button>
           <div class="flex flex-wrap gap-3 pt-2">
             <a [href]="p().linkedin" target="_blank" rel="noopener" class="btn-ghost !py-2">LinkedIn ↗</a>
@@ -197,19 +197,19 @@ export class Testimonials {
         } @else {
           <div>
             <label for="name" class="text-sm text-slate-300">{{ t().contact.name }}</label>
-            <input id="name" name="name" required autocomplete="name" class="mt-1.5 w-full rounded-xl border border-white/10 bg-white/5 px-4 py-3 text-white outline-none transition focus:border-sky-400/60">
+            <input id="name" name="name" required autocomplete="name" class="mt-1.5 w-full rounded-xl border border-white/10 bg-white/5 px-4 py-3 text-white transition focus:border-sky-400/60">
           </div>
           <div>
             <label for="email" class="text-sm text-slate-300">{{ t().contact.email }}</label>
-            <input id="email" name="email" type="email" required autocomplete="email" class="mt-1.5 w-full rounded-xl border border-white/10 bg-white/5 px-4 py-3 text-white outline-none transition focus:border-sky-400/60">
+            <input id="email" name="email" type="email" required autocomplete="email" class="mt-1.5 w-full rounded-xl border border-white/10 bg-white/5 px-4 py-3 text-white transition focus:border-sky-400/60">
           </div>
           <div>
-            <label for="company" class="text-sm text-slate-300">{{ t().contact.company }} <span class="text-slate-500">{{ t().contact.optional }}</span></label>
-            <input id="company" name="company" autocomplete="organization" class="mt-1.5 w-full rounded-xl border border-white/10 bg-white/5 px-4 py-3 text-white outline-none transition focus:border-sky-400/60">
+            <label for="company" class="text-sm text-slate-300">{{ t().contact.company }} <span class="text-slate-400">{{ t().contact.optional }}</span></label>
+            <input id="company" name="company" autocomplete="organization" class="mt-1.5 w-full rounded-xl border border-white/10 bg-white/5 px-4 py-3 text-white transition focus:border-sky-400/60">
           </div>
           <div>
             <label for="message" class="text-sm text-slate-300">{{ t().contact.message }}</label>
-            <textarea id="message" name="message" required rows="4" class="mt-1.5 w-full resize-none rounded-xl border border-white/10 bg-white/5 px-4 py-3 text-white outline-none transition focus:border-sky-400/60"></textarea>
+            <textarea id="message" name="message" required rows="4" class="mt-1.5 w-full resize-none rounded-xl border border-white/10 bg-white/5 px-4 py-3 text-white transition focus:border-sky-400/60"></textarea>
           </div>
           <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true">
           @if (error()) { <p class="text-sm text-rose-300" role="alert">{{ error() }}</p> }

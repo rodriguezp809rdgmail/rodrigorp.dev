@@ -47,13 +47,17 @@ export class Lang {
 }
 
 const langOf = (url: string): LangCode => (url === '/es' || url.startsWith('/es/') || url.startsWith('/es#') || url.startsWith('/es?') ? 'es' : 'en');
-const stripLang = (path: string) => (path === '/es' ? '/' : path.startsWith('/es/') ? path.slice(3) : path) || '/';
+const stripLang = (path: string) => {
+  const p = path.length > 1 ? path.replace(/\/+$/, '') : path; // Netlify serves '/work/x/' — drop the trailing slash
+  return (p === '/es' ? '/' : p.startsWith('/es/') ? p.slice(3) : p) || '/';
+};
 
 const SITE = 'https://www.rodrigorp.dev';
 /** Per-page canonical URL + hreflang alternates, so search engines index both languages correctly. */
 function setAlternates(doc: Document, url: string) {
   const path = stripLang(url.split(/[?#]/)[0]);
-  const en = SITE + path, es = SITE + '/es' + (path === '/' ? '' : path);
+  const slash = (p: string) => (p === '/' ? '/' : p + '/'); // Netlify serves '/work/x/' (pretty URLs)
+  const en = SITE + slash(path), es = SITE + '/es' + slash(path);
   const link = (rel: string, href: string, hreflang?: string) => {
     const sel = hreflang ? `link[rel=${rel}][hreflang=${hreflang}]` : `link[rel=${rel}]:not([hreflang])`;
     let el = doc.head.querySelector<HTMLLinkElement>(sel);
@@ -65,4 +69,5 @@ function setAlternates(doc: Document, url: string) {
   link('alternate', es, 'es');
   link('alternate', en, 'x-default');
   doc.head.querySelector('meta[property="og:url"]')?.setAttribute('content', langOf(url) === 'es' ? es : en);
+  doc.head.querySelector('meta[property="og:locale"]')?.setAttribute('content', langOf(url) === 'es' ? 'es_DO' : 'en_US');
 }

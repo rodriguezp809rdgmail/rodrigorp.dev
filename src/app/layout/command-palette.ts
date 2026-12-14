@@ -14,23 +14,23 @@ interface Cmd { label: string; hint: string; run: () => void; }
   <dialog #dlg (close)="query.set('')" (click)="onBackdrop($event)"
     class="m-auto mt-[12vh] w-[min(640px,92vw)] rounded-2xl border border-white/10 bg-panel/95 p-0 text-slate-200 shadow-2xl backdrop:bg-black/60 backdrop:backdrop-blur-sm">
     <div class="flex items-center gap-3 border-b border-white/10 px-4">
-      <span class="text-slate-500" aria-hidden="true">⌘</span>
-      <input #inp class="w-full bg-transparent py-4 text-base text-white outline-none placeholder:text-slate-500"
+      <span class="text-slate-400" aria-hidden="true">⌘</span>
+      <input #inp class="w-full bg-transparent py-4 text-base text-white outline-none placeholder:text-slate-400"
         [placeholder]="t().palette.placeholder" [attr.aria-label]="t().palette.search"
         [value]="query()" (input)="query.set(inp.value); active.set(0)" (keydown)="nav($event)">
-      <kbd class="rounded border border-white/10 px-1.5 text-[10px] text-slate-500">ESC</kbd>
+      <kbd class="rounded border border-white/10 px-1.5 text-[10px] text-slate-400">ESC</kbd>
     </div>
     <ul class="max-h-[50vh] overflow-y-auto p-2" role="listbox">
       @for (c of results(); track c.label; let i = $index) {
         <li role="option" [attr.aria-selected]="i === active()">
-          <button type="button" (click)="exec(c)" (mouseenter)="active.set(i)"
+          <button type="button" (click)="exec(c)" (mouseenter)="active.set(i)" [attr.data-active]="i === active() || null"
             class="flex w-full items-center justify-between rounded-lg px-3 py-2.5 text-left text-sm"
             [class.bg-white/10]="i === active()">
-            <span>{{ c.label }}</span><span class="text-xs text-slate-500">{{ c.hint }}</span>
+            <span>{{ c.label }}</span><span class="text-xs text-slate-400">{{ c.hint }}</span>
           </button>
         </li>
       } @empty {
-        <li class="px-3 py-6 text-center text-sm text-slate-500">{{ t().palette.none }}</li>
+        <li class="px-3 py-6 text-center text-sm text-slate-400">{{ t().palette.none }}</li>
       }
     </ul>
   </dialog>`,
@@ -77,6 +77,7 @@ export class CommandPalette {
     const n = this.results().length;
     if (e.key === 'ArrowDown') { e.preventDefault(); this.active.update(i => (i + 1) % Math.max(n, 1)); }
     if (e.key === 'ArrowUp') { e.preventDefault(); this.active.update(i => (i - 1 + n) % Math.max(n, 1)); }
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') this.dlg().nativeElement.querySelectorAll('[role=option]')[this.active()]?.scrollIntoView({ block: 'nearest' });
     if (e.key === 'Enter') { const c = this.results()[this.active()]; if (c) this.exec(c); }
   }
 

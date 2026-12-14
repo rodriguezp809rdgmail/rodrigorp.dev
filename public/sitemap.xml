@@ -1,18 +1,153 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.rodrigorp.dev/</loc></url>
-  <url><loc>https://www.rodrigorp.dev/work/anima</loc></url>
-  <url><loc>https://www.rodrigorp.dev/work/selem</loc></url>
-  <url><loc>https://www.rodrigorp.dev/work/vuc</loc></url>
-  <url><loc>https://www.rodrigorp.dev/work/heimo</loc></url>
-  <url><loc>https://www.rodrigorp.dev/work/claridad</loc></url>
-  <url><loc>https://www.rodrigorp.dev/work/qa-panel</loc></url>
-  <url><loc>https://www.rodrigorp.dev/work/bot-factory</loc></url>
-  <url><loc>https://www.rodrigorp.dev/work/medfam</loc></url>
-  <url><loc>https://www.rodrigorp.dev/work/edi</loc></url>
-  <url><loc>https://www.rodrigorp.dev/work/domicode</loc></url>
-  <url><loc>https://www.rodrigorp.dev/work/coop-rpg</loc></url>
-  <url><loc>https://www.rodrigorp.dev/work/cxgenies</loc></url>
-  <url><loc>https://www.rodrigorp.dev/work/sgsc</loc></url>
-  <url><loc>https://www.rodrigorp.dev/work/ocean-lea</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://www.rodrigorp.dev/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rodrigorp.dev/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.rodrigorp.dev/es/"/>
+  </url>
+  <url>
+    <loc>https://www.rodrigorp.dev/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rodrigorp.dev/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.rodrigorp.dev/es/"/>
+  </url>
+  <url>
+    <loc>https://www.rodrigorp.dev/work/anima/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rodrigorp.dev/work/anima/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.rodrigorp.dev/es/work/anima/"/>
+  </url>
+  <url>
+    <loc>https://www.rodrigorp.dev/es/work/anima/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rodrigorp.dev/work/anima/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.rodrigorp.dev/es/work/anima/"/>
+  </url>
+  <url>
+    <loc>https://www.rodrigorp.dev/work/selem/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rodrigorp.dev/work/selem/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.rodrigorp.dev/es/work/selem/"/>
+  </url>
+  <url>
+    <loc>https://www.rodrigorp.dev/es/work/selem/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rodrigorp.dev/work/selem/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.rodrigorp.dev/es/work/selem/"/>
+  </url>
+  <url>
+    <loc>https://www.rodrigorp.dev/work/vuc/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rodrigorp.dev/work/vuc/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.rodrigorp.dev/es/work/vuc/"/>
+  </url>
+  <url>
+    <loc>https://www.rodrigorp.dev/es/work/vuc/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rodrigorp.dev/work/vuc/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.rodrigorp.dev/es/work/vuc/"/>
+  </url>
+  <url>
+    <loc>https://www.rodrigorp.dev/work/heimo/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rodrigorp.dev/work/heimo/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.rodrigorp.dev/es/work/heimo/"/>
+  </url>
+  <url>
+    <loc>https://www.rodrigorp.dev/es/work/heimo/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rodrigorp.dev/work/heimo/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.rodrigorp.dev/es/work/heimo/"/>
+  </url>
+  <url>
+    <loc>https://www.rodrigorp.dev/work/claridad/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rodrigorp.dev/work/claridad/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.rodrigorp.dev/es/work/claridad/"/>
+  </url>
+  <url>
+    <loc>https://www.rodrigorp.dev/es/work/claridad/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rodrigorp.dev/work/claridad/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.rodrigorp.dev/es/work/claridad/"/>
+  </url>
+  <url>
+    <loc>https://www.rodrigorp.dev/work/qa-panel/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rodrigorp.dev/work/qa-panel/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.rodrigorp.dev/es/work/qa-panel/"/>
+  </url>
+  <url>
+    <loc>https://www.rodrigorp.dev/es/work/qa-panel/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rodrigorp.dev/work/qa-panel/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.rodrigorp.dev/es/work/qa-panel/"/>
+  </url>
+  <url>
+    <loc>https://www.rodrigorp.dev/work/bot-factory/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rodrigorp.dev/work/bot-factory/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.rodrigorp.dev/es/work/bot-factory/"/>
+  </url>
+  <url>
+    <loc>https://www.rodrigorp.dev/es/work/bot-factory/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rodrigorp.dev/work/bot-factory/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.rodrigorp.dev/es/work/bot-factory/"/>
+  </url>
+  <url>
+    <loc>https://www.rodrigorp.dev/work/medfam/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rodrigorp.dev/work/medfam/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.rodrigorp.dev/es/work/medfam/"/>
+  </url>
+  <url>
+    <loc>https://www.rodrigorp.dev/es/work/medfam/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rodrigorp.dev/work/medfam/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.rodrigorp.dev/es/work/medfam/"/>
+  </url>
+  <url>
+    <loc>https://www.rodrigorp.dev/work/edi/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rodrigorp.dev/work/edi/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.rodrigorp.dev/es/work/edi/"/>
+  </url>
+  <url>
+    <loc>https://www.rodrigorp.dev/es/work/edi/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rodrigorp.dev/work/edi/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.rodrigorp.dev/es/work/edi/"/>
+  </url>
+  <url>
+    <loc>https://www.rodrigorp.dev/work/domicode/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rodrigorp.dev/work/domicode/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.rodrigorp.dev/es/work/domicode/"/>
+  </url>
+  <url>
+    <loc>https://www.rodrigorp.dev/es/work/domicode/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rodrigorp.dev/work/domicode/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.rodrigorp.dev/es/work/domicode/"/>
+  </url>
+  <url>
+    <loc>https://www.rodrigorp.dev/work/coop-rpg/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rodrigorp.dev/work/coop-rpg/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.rodrigorp.dev/es/work/coop-rpg/"/>
+  </url>
+  <url>
+    <loc>https://www.rodrigorp.dev/es/work/coop-rpg/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rodrigorp.dev/work/coop-rpg/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.rodrigorp.dev/es/work/coop-rpg/"/>
+  </url>
+  <url>
+    <loc>https://www.rodrigorp.dev/work/cxgenies/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rodrigorp.dev/work/cxgenies/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.rodrigorp.dev/es/work/cxgenies/"/>
+  </url>
+  <url>
+    <loc>https://www.rodrigorp.dev/es/work/cxgenies/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rodrigorp.dev/work/cxgenies/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.rodrigorp.dev/es/work/cxgenies/"/>
+  </url>
+  <url>
+    <loc>https://www.rodrigorp.dev/work/sgsc/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rodrigorp.dev/work/sgsc/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.rodrigorp.dev/es/work/sgsc/"/>
+  </url>
+  <url>
+    <loc>https://www.rodrigorp.dev/es/work/sgsc/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rodrigorp.dev/work/sgsc/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.rodrigorp.dev/es/work/sgsc/"/>
+  </url>
+  <url>
+    <loc>https://www.rodrigorp.dev/work/ocean-lea/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rodrigorp.dev/work/ocean-lea/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.rodrigorp.dev/es/work/ocean-lea/"/>
+  </url>
+  <url>
+    <loc>https://www.rodrigorp.dev/es/work/ocean-lea/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rodrigorp.dev/work/ocean-lea/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.rodrigorp.dev/es/work/ocean-lea/"/>
+  </url>
 </urlset>

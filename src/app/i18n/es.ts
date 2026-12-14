@@ -6,13 +6,13 @@ import { PROFILE } from '../data/profile';
 
 export const PROFILE_ES: typeof PROFILE = {
   ...PROFILE,
-  roles: ['Software Engineer', 'Arquitecto Frontend', 'Desarrollador Full-Stack', 'Angular · React · .NET'],
+  roles: ['Software Engineer', 'Senior Frontend Engineer', 'Desarrollador Full-Stack', 'Angular · React · .NET'],
   pitch: 'Construyo plataformas de gobierno, ERPs y productos SaaS que la gente usa cada día, desde la arquitectura hasta el último píxel.',
   location: 'República Dominicana',
   availability: ['Remoto', 'Presencial en República Dominicana', 'Abierto a reubicación (patrocinio de visa)'],
   stats: [
     { value: '5+', label: 'años entregando software en producción' },
-    { value: '200k', label: 'clientes en SaaS cuya UI construí' },
+    { value: '200k', label: 'clientes en la base del SaaS cuya UI construí' },
     { value: '500+', label: 'usuarios diarios en apps de gobierno' },
     { value: '14', label: 'proyectos, 6 de gobierno' },
   ],
@@ -63,7 +63,7 @@ export const JOBS_ES: Job[] = [
     title: 'Frontend Engineer', company: 'CXGenies', location: 'República Dominicana · Remoto', dates: 'Ene 2024 – Ago 2026',
     summary: 'Plataforma con IA que analiza interacciones con clientes y automatiza evaluaciones de calidad.',
     bullets: [
-      'Implementé más de 40 componentes modulares en Angular 17, React 19 y Next.js para una plataforma SaaS usada por 200.000 clientes.',
+      'Implementé más de 40 componentes modulares en Angular 17, React 19 y Next.js para una plataforma SaaS con una base de 200,000 clientes.',
       'Reduje el tiempo de despliegue integrando Tailwind CSS y Next.js en la plataforma CRM principal.',
       'Construí una capa de API en TypeScript/Node entre frontend y backend que redujo los errores de integración.',
       'Implementé pipelines de CI/CD con Azure DevOps para entregar más rápido y con menos errores.',
@@ -108,7 +108,7 @@ export const PROJECTS_ES: Record<string, ProjectText> = {
     role: 'Arquitectura y desarrollo full-stack: backend en monolito modular .NET y frontend en Angular.',
     highlights: [
       'Acciones de personal con flujo de aprobación, separación de funciones y re-autenticación reforzada',
-      'Periodo probatorio, evaluaciones, licencias, capacitación, régimen disciplinario, salud laboral y concursos',
+      'Periodo probatorio, evaluaciones, licencias, capacitación, régimen disciplinario, seguridad y salud en el trabajo, y concursos',
       'Enmascarado de datos personales, columnas cifradas y bitácora de auditoría a prueba de manipulación',
       'Además: nómina, finanzas, compras, almacén y un motor de reportes con tablas dinámicas',
     ],
@@ -118,7 +118,7 @@ export const PROJECTS_ES: Record<string, ProjectText> = {
       architecture: [
         { layer: 'Cliente', items: ['Angular 20 (zoneless, signals)', 'Rutas por feature', 'Navegación según rol'] },
         { layer: 'API', items: ['Minimal APIs .NET 10', 'Handlers CQRS + Result<T>', 'Login federado → JWT propio'] },
-        { layer: 'Módulos', items: ['Capital Humano', 'Nómina', 'Finanzas', 'Compras', 'Almacén'] },
+        { layer: 'Módulos', items: ['Capital Humano', 'Nómina', 'Finanzas', 'Compras', 'Almacén', 'Proyectos'] },
         { layer: 'Datos', items: ['PostgreSQL / EF Core', 'Filtro global por institución', 'Columnas cifradas', 'Auditoría encadenada'] },
       ],
       decisions: [
@@ -164,7 +164,7 @@ export const PROJECTS_ES: Record<string, ProjectText> = {
         { title: 'Arqueo de caja a ciegas', text: 'Al cerrar turno, la recepcionista cuenta el efectivo sin ver el total esperado; el sistema calcula la diferencia y la señala al dueño.' },
       ],
       hardParts: [
-        { title: 'PDFs grandes en un servidor pequeño', text: 'Los volantes de nómina y los reportes ejecutivos se generan por lotes acotados para que una máquina de 512 MB nunca se quede sin memoria.' },
+        { title: 'PDFs grandes en un servidor pequeño', text: 'Los volantes de nómina y los reportes ejecutivos se generan por lotes acotados para que una máquina pequeña nunca se quede sin memoria.' },
         { title: 'Probar lo que toca dinero', text: 'Los tests de integración corren contra un PostgreSQL real en CI (Vitest + Supertest), porque los mocks esconderían justo los errores que importan.' },
       ],
       outcome: [
@@ -195,7 +195,7 @@ export const PROJECTS_ES: Record<string, ProjectText> = {
       ],
       decisions: [
         { title: 'La paleta solo ofrece lo que el motor ejecuta', text: 'Cada figura corresponde a un tipo de paso soportado, y los tipos nuevos se detectan a partir de los metadatos del motor, así la interfaz nunca se adelanta al backend.' },
-        { title: 'Una validación previa, no solo un linter', text: 'Reglas de validación con código detectan nodos inalcanzables, compuertas sin configurar y topologías que romperían las uniones; al publicar, las advertencias pasan a ser errores.' },
+        { title: 'Una validación previa, no solo un linter', text: 'Reglas de validación, cada una con su código, detectan nodos inalcanzables, compuertas sin configurar y topologías que romperían las uniones; al publicar, las advertencias pasan a ser errores.' },
         { title: 'El JSON emitido es un contrato', text: 'La salida del compilador está congelada y versionada con el equipo de backend; cambiar el nombre de un tipo de paso rompería en silencio todos los procesos en ejecución.' },
         { title: 'Signals + OnPush donde vale la pena', text: 'Migré 17 vistas a signals y OnPush, y unifiqué los estados de carga/vacío/error y la paginación en componentes compartidos.' },
       ],
@@ -261,13 +261,13 @@ export const PROJECTS_ES: Record<string, ProjectText> = {
       problem: 'Por ley, cada institución pública debe responder las solicitudes de información en 15 días hábiles. Las solicitudes llegaban por portal, correo, teléfono y en persona, rebotaban entre departamentos y los plazos se llevaban en hojas de cálculo.',
       architecture: [
         { layer: 'Recepción', items: ['Referencia del portal', 'Correo / teléfono / presencial', 'Detección de duplicados'] },
-        { layer: 'Flujo', items: ['Máquina de 8 estados', 'Asignación y delegación', 'Colaboración entre unidades'] },
+        { layer: 'Flujo', items: ['Máquina de estados de 8 pasos', 'Asignación y delegación', 'Colaboración entre unidades'] },
         { layer: 'Respuesta', items: ['Borradores compilados de las unidades', 'Aprobación por otro usuario', 'Notificación y cierre'] },
         { layer: 'Confianza', items: ['Aislamiento (4 capas)', 'Hash SHA-256 de documentos', 'Auditoría de solo inserción'] },
       ],
       decisions: [
         { title: 'Una máquina de estados explícita', text: 'Cada solicitud pasa por ocho pasos con transiciones controladas; los expedientes cerrados quedan en solo lectura y solo pueden reabrirse o recurrirse con permiso.' },
-        { title: 'Los plazos son ciudadanos de primera', text: 'El plazo legal en días hábiles se calcula para cada caso y se muestra como en tiempo, por vencer o vencido en bandejas y paneles.' },
+        { title: 'Los plazos, en el centro', text: 'El plazo legal en días hábiles se calcula para cada caso y se muestra como en tiempo, por vencer o vencido en bandejas y paneles.' },
         { title: 'Tests de arquitectura', text: 'Los límites entre módulos se hacen cumplir con tests, para que el código no se convierta poco a poco en una bola de barro.' },
       ],
       hardParts: [
@@ -330,14 +330,14 @@ export const PROJECTS_ES: Record<string, ProjectText> = {
     tagline: 'Simulador de vida cooperativo en pixel art · en desarrollo',
     summary: 'Un RPG 2D cenital para hasta 4 jugadores en un pueblo medieval simulado con economía cerrada, oficios, necesidades y relaciones.',
     role: 'Único desarrollador: sistemas de juego, red, interfaz y herramientas.',
-    highlights: ['Cooperativo en línea con Netcode + Relay', 'Economía del pueblo simulada y tiendas', 'Diálogos con opciones', 'Más de 1.100 commits con tests automatizados'],
+    highlights: ['Cooperativo en línea con Netcode + Relay', 'Economía del pueblo simulada y tiendas', 'Diálogos con opciones', 'Más de 1,100 commits con tests automatizados'],
     status: 'En desarrollo',
   },
   cxgenies: {
     tagline: 'SaaS de experiencia del cliente con IA',
     summary: 'Una plataforma de experiencia del cliente y gestión de calidad con IA: centraliza datos multicanal, automatiza evaluaciones de calidad, calcula CSAT y NPS y genera planes de acción priorizados.',
     role: 'Lideré el desarrollo front-end: paneles, formularios dinámicos, filtros inteligentes, visualización de métricas, reportes PDF e i18n. También prototipé el cliente móvil en Flutter.',
-    highlights: ['Más de 40 componentes reutilizables', 'Paneles de NPS / CSAT / cumplimiento', 'Reportes PDF automáticos', 'Usado por 200.000 clientes'],
+    highlights: ['Más de 40 componentes reutilizables', 'Paneles de NPS / CSAT / cumplimiento', 'Reportes PDF automáticos', 'Plataforma con una base de 200,000 clientes'],
     status: 'En producción',
   },
   sgsc: {
@@ -352,6 +352,6 @@ export const PROJECTS_ES: Record<string, ProjectText> = {
     summary: 'Plataforma web para una empresa estadounidense de remodelación residencial de lujo, enfocada en facturación transparente y comunicación con el cliente.',
     role: 'Front-End Developer remoto: rendimiento, componentes dinámicos, diseño responsive y QA con Jasmine y Cypress.',
     highlights: ['Cargas más rápidas con React / Next.js', 'UI responsive y alineada con la marca', 'Tests automatizados y CI/CD'],
-    status: 'En producción',
+    status: 'Entregado · 2022–23',
   },
 };

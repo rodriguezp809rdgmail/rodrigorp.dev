@@ -51,7 +51,7 @@ import { Reveal, Spotlight } from '../shared/fx';
               }
             </div>
           }
-          @if (p.images.length) { <p class="mt-2 text-xs text-slate-500">{{ t().cs.fictional }}</p> }
+          @if (p.demoData) { <p class="mt-2 text-xs text-slate-400">{{ t().cs.fictional }}</p> }
         </div>
 
         <!-- Role + stack -->
@@ -155,6 +155,7 @@ import { Reveal, Spotlight } from '../shared/fx';
     </article>
 
     <dialog #lightbox (click)="lightbox.close()" class="m-auto max-h-[95vh] max-w-[95vw] bg-transparent p-0 backdrop:bg-black/85 backdrop:backdrop-blur">
+      <button type="button" class="chip fixed right-4 top-4 cursor-pointer !bg-black/70" (click)="lightbox.close()">✕ {{ t().nav.close }}</button>
       @if (p.images.length) { <img [src]="p.images[active()]" [alt]="p.title" class="max-h-[95vh] max-w-[95vw] rounded-xl"> }
     </dialog>
   } @else {

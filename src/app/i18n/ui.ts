@@ -1,11 +1,11 @@
 import { LangCode } from './lang';
 
 const EN = {
-  nav: { work: 'Work', experience: 'Experience', about: 'About', contact: 'Contact', search: 'Search', cv: 'Download CV', skip: 'Skip to content', menu: 'Menu', palette: 'Open command palette' },
+  nav: { work: 'Work', experience: 'Experience', about: 'About', contact: 'Contact', search: 'Search', cv: 'Download CV', skip: 'Skip to content', menu: 'Menu', palette: 'Open command palette', main: 'Main', homeLink: 'rodrigorp.dev — home', close: 'Close' },
   hero: { open: 'Open to work · Remote · DR on-site · Relocation', viewWork: 'View my work →', contact: 'Contact', now: 'Now', stack: 'Stack', scroll: 'SCROLL ↓', portrait: 'Portrait of Rodrigo Rodríguez' },
   marquee: 'Organizations I’ve worked with',
   work: {
-    eyebrow: 'Selected work', title: 'Things I’ve built that', titleHi: 'people use every day',
+    eyebrow: 'Selected work', title: 'Things I’ve built,', titleHi: 'from production to prototypes',
     intro: 'Most of my professional work is private. These are case studies with fictional data — I’m happy to give a live walkthrough in an interview.',
     more: 'More projects', filter: 'Filter projects', all: 'All', caseStudy: 'Case study', tech: 'Tech', screenshot: 'screenshot',
   },
@@ -43,11 +43,11 @@ const EN = {
 export type Ui = typeof EN;
 
 const ES: Ui = {
-  nav: { work: 'Proyectos', experience: 'Experiencia', about: 'Sobre mí', contact: 'Contacto', search: 'Buscar', cv: 'Descargar CV', skip: 'Ir al contenido', menu: 'Menú', palette: 'Abrir paleta de comandos' },
+  nav: { work: 'Proyectos', experience: 'Experiencia', about: 'Sobre mí', contact: 'Contacto', search: 'Buscar', cv: 'Descargar CV', skip: 'Ir al contenido', menu: 'Menú', palette: 'Abrir paleta de comandos', main: 'Principal', homeLink: 'rodrigorp.dev — inicio', close: 'Cerrar' },
   hero: { open: 'Disponible · Remoto · Presencial en RD · Reubicación', viewWork: 'Ver mi trabajo →', contact: 'Contacto', now: 'Ahora', stack: 'Stack', scroll: 'BAJAR ↓', portrait: 'Retrato de Rodrigo Rodríguez' },
   marquee: 'Organizaciones con las que he trabajado',
   work: {
-    eyebrow: 'Trabajo destacado', title: 'Cosas que he construido y que', titleHi: 'la gente usa cada día',
+    eyebrow: 'Trabajo destacado', title: 'Cosas que he construido,', titleHi: 'de producción a prototipos',
     intro: 'La mayor parte de mi trabajo profesional es privado. Estos son casos de estudio con datos ficticios; con gusto hago un recorrido en vivo en una entrevista.',
     more: 'Más proyectos', filter: 'Filtrar proyectos', all: 'Todos', caseStudy: 'Caso de estudio', tech: 'Tecnología', screenshot: 'captura',
   },

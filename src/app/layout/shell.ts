@@ -15,10 +15,10 @@ import { CommandPalette } from './command-palette';
   <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded focus:bg-white focus:px-3 focus:py-2 focus:text-ink">{{ t().nav.skip }}</a>
   <header class="fixed inset-x-0 top-0 z-40 transition-all duration-500"
           [class]="scrolled() ? 'bg-ink/70 backdrop-blur-xl border-b border-white/5 py-3' : 'py-5'">
-    <nav class="container-x flex items-center justify-between gap-4" aria-label="Main">
-      <a [routerLink]="c.lang.home()" class="group flex items-center gap-2.5 font-display text-lg font-bold text-white" aria-label="rodrigorp.dev — home">
+    <nav class="container-x flex items-center justify-between gap-4" [attr.aria-label]="t().nav.main">
+      <a [routerLink]="c.lang.home()" class="group flex items-center gap-2.5 font-display text-lg font-bold text-white" [attr.aria-label]="t().nav.homeLink">
         <img src="/logo.svg" alt="" width="34" height="34" class="h-[34px] w-[34px] transition duration-500 group-hover:rotate-[-8deg] group-hover:scale-110">
-        <span>rodrigo<span class="text-gradient">rp</span><span class="text-slate-500">.dev</span></span>
+        <span>rodrigo<span class="text-gradient">rp</span><span class="text-slate-400">.dev</span></span>
       </a>
       <ul class="hidden items-center gap-7 text-sm md:flex">
         @for (l of links(); track l.f) {
@@ -27,7 +27,7 @@ import { CommandPalette } from './command-palette';
       </ul>
       <div class="flex items-center gap-2">
         <button type="button" (click)="palette().open()" class="chip hidden cursor-pointer hover:border-white/30 sm:inline-flex" [attr.aria-label]="t().nav.palette">
-          {{ t().nav.search }} <kbd class="text-[10px] text-slate-500">Ctrl K</kbd>
+          {{ t().nav.search }} <kbd class="text-[10px] text-slate-400">Ctrl K</kbd>
         </button>
         <a [href]="cv" target="_blank" rel="noopener" class="btn-primary !hidden !px-4 !py-2 sm:!inline-flex">{{ t().nav.cv }}</a>
         <button type="button" (click)="c.lang.switchTo(other())" class="chip cursor-pointer font-semibold uppercase hover:border-white/30"
@@ -62,7 +62,7 @@ export class Nav {
   selector: 'app-footer',
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
-  <footer class="border-t border-white/5 py-10 text-sm text-slate-500">
+  <footer class="border-t border-white/5 py-10 text-sm text-slate-400">
     <div class="container-x flex flex-col items-center justify-between gap-4 sm:flex-row">
       <p>© {{ year }} {{ p.fullName }} · <a [href]="p.source" target="_blank" rel="noopener" class="underline decoration-white/20 underline-offset-4 hover:text-white">{{ c.ui().footer }}</a></p>
       <div class="flex gap-5">

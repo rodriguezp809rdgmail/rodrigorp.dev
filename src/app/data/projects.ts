@@ -19,6 +19,8 @@ export interface Project {
   /** Tailwind-free accent used for gradients/glows. */
   accent: string;
   images: string[];
+  /** Screenshots use fictional demo data (shows a note under the gallery). */
+  demoData?: boolean;
   summary: string;
   role: string;
   highlights: string[];
@@ -46,6 +48,7 @@ export const PROJECTS: Project[] = [
     featured: true,
     year: '2026',
     accent: '#38bdf8',
+    demoData: true,
     images: seq('anima', ['dashboard-approvals', 'employee-directory', 'employee-file', 'org-structure', 'payroll-run', 'performance-evaluation']),
     summary:
       'A multi-tenant ERP designed for public institutions as a modern replacement for SAP. Its first pillar is Human Capital: employee records, org structure, personnel actions, payroll and evaluations — with security and auditability built in from day one.',
@@ -64,7 +67,7 @@ export const PROJECTS: Project[] = [
       architecture: [
         { layer: 'Client', items: ['Angular 20 (zoneless, signals)', 'Feature-based routes', 'Role-aware navigation'] },
         { layer: 'API', items: ['.NET 10 minimal APIs', 'CQRS handlers + Result<T>', 'Federated login → own JWT'] },
-        { layer: 'Modules', items: ['Human Capital', 'Payroll', 'Finance', 'Procurement', 'Inventory'] },
+        { layer: 'Modules', items: ['Human Capital', 'Payroll', 'Finance', 'Procurement', 'Inventory', 'Projects'] },
         { layer: 'Data', items: ['PostgreSQL / EF Core', 'Global tenant filter', 'Encrypted columns', 'Hash-chained audit log'] },
       ],
       decisions: [
@@ -92,6 +95,7 @@ export const PROJECTS: Project[] = [
     featured: true,
     year: '2026',
     accent: '#a3e635',
+    demoData: true,
     images: seq('selem', ['room-board', 'checkin', 'housekeeping-mobile', 'fiscal-invoice', 'payroll', 'financial-report']),
     summary:
       'An operations system for a hotel in the Dominican Republic that also runs the owner’s rental building. It replaced paper and spreadsheets for the front desk, housekeeping, billing, payroll and the owner’s reporting.',
@@ -120,7 +124,7 @@ export const PROJECTS: Project[] = [
         { title: 'Blind cash count', text: 'At shift close the receptionist counts cash without seeing the expected total; the system computes the difference and flags it for the owner.' },
       ],
       hardParts: [
-        { title: 'Big PDFs on a tiny server', text: 'Payroll slips and executive reports are generated in bounded batches so a 512 MB VM never runs out of memory.' },
+        { title: 'Big PDFs on a tiny server', text: 'Payroll slips and executive reports are generated in bounded batches so a small VM never runs out of memory.' },
         { title: 'Testing what touches money', text: 'Integration tests run against a real PostgreSQL in CI (Vitest + Supertest), because mocks would hide the bugs that matter here.' },
       ],
       outcome: [
@@ -184,7 +188,7 @@ export const PROJECTS: Project[] = [
     featured: true,
     year: '2026',
     accent: '#f97316',
-    images: [`${W}heimo-dashboard.jpg`, `${W}heimo-hud.jpg`],
+    images: [`${W}heimo-dashboard.jpg`],
     summary:
       'A desktop and web app to plan, run and debrief squad operations in Star Citizen. An always-on-top HUD floats over the game and gives each player orders for their role, driven by global hotkeys.',
     role: 'Sole developer: product, architecture, frontend, Rust desktop shell, database and releases.',
@@ -231,6 +235,7 @@ export const PROJECTS: Project[] = [
     featured: true,
     year: '2026',
     accent: '#4ade80',
+    demoData: true,
     images: seq('claridad', ['inbox', 'case-file', 'approval', 'dashboard', 'intake-form']),
     summary:
       'A multi-institution platform for access-to-information offices: intake, assignment, collaboration between units, approval and the official response to every citizen request — inside the legal deadline.',
@@ -379,7 +384,7 @@ export const PROJECTS: Project[] = [
     summary:
       'A customer experience and quality management platform powered by AI: it centralizes multichannel data, automates quality evaluations, computes CSAT and NPS and generates prioritized action plans.',
     role: 'Led front-end development: dashboards, dynamic forms, smart filters, metric visualizations, PDF reports and i18n. Also prototyped the Flutter mobile client.',
-    highlights: ['40+ reusable components', 'NPS / CSAT / compliance dashboards', 'Automatic PDF reports', 'Used by 200,000 customers'],
+    highlights: ['40+ reusable components', 'NPS / CSAT / compliance dashboards', 'Automatic PDF reports', 'Platform serving a base of 200,000 customers'],
     tech: ['Angular', 'React', 'Next.js', 'Tailwind', 'Chart.js', 'Flutter'],
     status: 'In production',
     live: { url: 'https://app.cxgenies.com/#/login', label: 'cxgenies.com' },
@@ -411,8 +416,7 @@ export const PROJECTS: Project[] = [
     role: 'Remote Front-End Developer: performance, dynamic components, responsive design and QA with Jasmine and Cypress.',
     highlights: ['Faster page loads with React / Next.js', 'Responsive, brand-aligned UI', 'Automated tests and CI/CD'],
     tech: ['Angular', 'React', 'Next.js', 'Jasmine', 'Cypress'],
-    status: 'In production',
-    live: { url: 'https://ocean-lea.com', label: 'ocean-lea.com' },
+    status: 'Delivered · 2022–23',
   },
 ];
 

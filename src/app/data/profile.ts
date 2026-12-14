@@ -3,7 +3,7 @@ export const PROFILE = {
   name: 'Rodrigo Rodríguez',
   fullName: 'Rodrigo Rodríguez Paulino',
   role: 'Software Engineer',
-  roles: ['Software Engineer', 'Frontend Architect', 'Full-Stack Developer', 'Angular · React · .NET'],
+  roles: ['Software Engineer', 'Senior Frontend Engineer', 'Full-Stack Developer', 'Angular · React · .NET'],
   pitch:
     'I build government platforms, ERPs and SaaS products that people use every day — from the architecture down to the last pixel.',
   location: 'Dominican Republic',
@@ -17,7 +17,7 @@ export const PROFILE = {
   site: 'https://www.rodrigorp.dev',
   stats: [
     { value: '5+', label: 'years shipping production software' },
-    { value: '200k', label: 'customers on SaaS I built UI for' },
+    { value: '200k', label: 'customer base on SaaS I built UI for' },
     { value: '500+', label: 'daily users on government apps' },
     { value: '14', label: 'projects, 6 for government' },
   ],
