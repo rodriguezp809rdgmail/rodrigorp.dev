@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --color-ink: #05070d;
+  --color-panel: #0b1020;
+  --color-line: rgb(255 255 255 / 0.08);
+  --color-brand: #38bdf8;
+  --color-brand-2: #a78bfa;
+  --color-brand-3: #f472b6;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; color-scheme: dark; }
+  body { @apply bg-ink text-slate-300 font-sans antialiased; }
+  h1, h2, h3, h4 { @apply font-display text-white tracking-tight; }
+  ::selection { background: rgb(56 189 248 / 0.35); color: #fff; }
+  :focus-visible { outline: 2px solid var(--color-brand); outline-offset: 3px; border-radius: 6px; }
+  section[id] { scroll-margin-top: 88px; }
+}
+
+@utility container-x { @apply mx-auto w-full max-w-6xl px-5 sm:px-8; }
+@utility eyebrow { @apply font-display text-xs uppercase tracking-[0.3em] text-sky-300/80; }
+@utility h-section { @apply text-3xl sm:text-5xl font-bold; }
+@utility text-gradient {
+  background: linear-gradient(90deg, var(--color-brand), var(--color-brand-2), var(--color-brand-3), var(--color-brand));
+  background-size: 300% 100%;
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+  animation: gradient-pan 8s linear infinite;
+}
+@utility glass { @apply bg-white/[0.03] border border-line backdrop-blur-xl; }
+@utility chip { @apply inline-flex items-center gap-1.5 rounded-full border border-line bg-white/[0.04] px-3 py-1 text-xs text-slate-300; }
+@utility btn { @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold transition-all duration-300; }
+@utility btn-primary { @apply btn text-ink bg-white hover:shadow-[0_0_40px_-5px_rgb(56_189_248/0.8)] hover:-translate-y-0.5; }
+@utility btn-ghost { @apply btn text-white border border-white/15 hover:border-white/40 hover:bg-white/5; }
+
+@layer components {
+  /* Cursor spotlight: --mx/--my are set by the spotlight directive. */
+  .spotlight { position: relative; isolation: isolate; }
+  .spotlight::before {
+    content: ""; position: absolute; inset: 0; border-radius: inherit; z-index: -1; pointer-events: none;
+    background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 50%), rgb(56 189 248 / 0.14), transparent 60%);
+    opacity: 0; transition: opacity .3s;
+  }
+  .spotlight:hover::before { opacity: 1; }
+
+  /* Scroll reveal: the reveal directive adds .is-in when the element enters the viewport. */
+  .reveal { opacity: 0; transform: translateY(24px); filter: blur(6px); transition: opacity .8s cubic-bezier(.2,.7,.2,1), transform .8s cubic-bezier(.2,.7,.2,1), filter .8s; transition-delay: var(--d, 0ms); }
+  .reveal.is-in { opacity: 1; transform: none; filter: none; }
+}
+
+@keyframes gradient-pan { to { background-position: 300% 0; } }
+@keyframes marquee { to { transform: translateX(-50%); } }
+@keyframes blink { 50% { opacity: 0; } }
+@keyframes float { 50% { transform: translateY(-10px); } }
+@keyframes pulse-ring { 0% { box-shadow: 0 0 0 0 rgb(74 222 128 / .6); } 100% { box-shadow: 0 0 0 10px rgb(74 222 128 / 0); } }
+
+.animate-marquee { animation: marquee 40s linear infinite; }
+.animate-float { animation: float 6s ease-in-out infinite; }
+.pulse-dot { animation: pulse-ring 1.8s infinite; }
+.caret { animation: blink 1s steps(1) infinite; }
+
+/* Page transitions between routes (Angular withViewTransitions). */
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: .45s; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .reveal { opacity: 1; transform: none; filter: none; }
+}
